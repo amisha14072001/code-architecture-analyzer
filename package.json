@@ -1,0 +1,37 @@
+{
+  "name": "code-architecture-analyzer",
+  "version": "1.0.0",
+  "description": "A developer-in-the-loop web app that helps developers understand code design & architecture, identify quality problems, and generate AI-ready refactoring prompts.",
+  "main": "backend/index.js",
+  "scripts": {
+    "start": "cd backend && node index.js",
+    "dev": "cd backend && node index.js",
+    "install-deps": "cd backend && npm install",
+    "test": "echo \"Tests coming soon!\" && exit 0"
+  },
+  "keywords": [
+    "code-analysis",
+    "architecture",
+    "refactoring",
+    "ai-tools",
+    "developer-tools",
+    "code-quality",
+    "static-analysis",
+    "python",
+    "d3.js",
+    "visualization"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/code-architecture-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/code-architecture-analyzer/issues"
+  },
+  "homepage": "https://github.com/yourusername/code-architecture-analyzer#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
