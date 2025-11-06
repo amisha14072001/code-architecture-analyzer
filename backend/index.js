@@ -12,7 +12,7 @@ const DEFAULT_PROJECT_DIR = path.resolve(__dirname, '..', 'CitySim');
 
 app.use(express.static(path.join(__dirname, 'public')));
 
-app.get('/health', (req, res) => { res.json({ status: 'ok' }); });
+app.get('/', (req, res) => { res.json({ status: 'ok' }); });
 
 app.get('/analyze', async (req, res) => {
   const projectDir = req.query.projectDir || DEFAULT_PROJECT_DIR;
